@@ -1,0 +1,8 @@
+[
+{"title":"Wi-Fi connectivity","keywords":["wifi","wi-fi","internet","network","connection","router"],"answer":"Check whether other devices can connect. Toggle Wi-Fi, reconnect to the network, and restart the router if authorized. If only one device is affected, check its network settings. What error do you see?"},
+{"title":"Account access","keywords":["password","login","account","locked","signin"],"answer":"Use your organization's official password reset page. Never share your password or verification code. If your account is locked, contact the IT administrator. Are you seeing an incorrect password or account locked message?"},
+{"title":"Slow computer","keywords":["slow","lag","performance","freeze","freezing","computer"],"answer":"Save your work, check CPU and memory usage in Task Manager, close unnecessary applications, and check available disk space. Restart if safe. Which application is consuming the most resources?"},
+{"title":"Suspicious email","keywords":["phishing","email","suspicious","malware","link"],"answer":"Do not click links or open attachments. Report the message through your organization's security channel. If you already entered credentials, contact IT immediately and reset them through the official portal."},
+{"title":"VPN troubleshooting","keywords":["vpn","remote","tunnel"],"answer":"Check your internet connection, confirm the VPN server and client configuration, and verify your account access. Do not disable security controls. What error code does the VPN client show?"},
+{"title":"Printer troubleshooting","keywords":["printer","print","printing"],"answer":"Check printer power, paper, connectivity and the print queue. Confirm you selected the correct printer. What status does the printer display?"}
+]

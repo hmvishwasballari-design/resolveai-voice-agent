@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.db
+*.db-*
+*.bak
+static_backup/
+static/index.backup.html
+.vscode/
+.idea/
