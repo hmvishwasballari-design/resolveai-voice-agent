@@ -10,6 +10,8 @@ load_dotenv(ROOT/'.env')
 KEY=os.getenv('GEMINI_API_KEY','').strip()
 MODEL=os.getenv('GEMINI_MODEL','gemini-2.5-flash').strip().removeprefix('models/')
 app=FastAPI(title='ResolveAI')
+from security_headers import install_security_headers
+install_security_headers(app)
 KB=json.loads((ROOT/'knowledge.json').read_text(encoding='utf-8'))
 @contextmanager
 def db():
